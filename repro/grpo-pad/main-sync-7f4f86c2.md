@@ -1,5 +1,7 @@
 # GRPO sampled-PAD regression on 7f4f86c2
 
+Validated merge [ced1f1e1](https://github.com/NVIDIA/Megatron-LM/commit/ced1f1e1d1e09424f6fe0460acca4e76014bcaa0). [Upstream DCO check](https://github.com/NVIDIA/Megatron-LM/runs/146355226179)
+
 CPU host names and temporary paths are omitted. Each result below is taken from the corresponding rank’s pytest JUnit report.
 
 The candidate source tree is `5aea276ea7e7cd5de60c9a6a344cebd3813b4b85`. The runs used RTX 4090 GPUs, PyTorch 2.8.0+cu128 and Transformer Engine 2.10.0.
